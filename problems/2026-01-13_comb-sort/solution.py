@@ -18,7 +18,6 @@ For manual testing run:
 python comb_sort.py
 """
 
-
 def comb_sort(data: list) -> list:
     """Pure implementation of comb sort algorithm in Python
     :param data: mutable collection with comparable items
@@ -50,7 +49,6 @@ def comb_sort(data: list) -> list:
             index += 1
 
     return data
-
 
 if __name__ == "__main__":
     import doctest
