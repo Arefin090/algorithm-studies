@@ -11,7 +11,6 @@ python3 iterative_merge_sort.py
 
 from __future__ import annotations
 
-
 def merge(input_list: list, low: int, mid: int, high: int) -> list:
     """
     sorting left-half and right-half individually
@@ -23,7 +22,6 @@ def merge(input_list: list, low: int, mid: int, high: int) -> list:
         result.append((left if left[0] <= right[0] else right).pop(0))
     input_list[low : high + 1] = result + left + right
     return input_list
-
 
 # iteration over the unsorted list
 def iter_merge_sort(input_list: list) -> list:
@@ -82,7 +80,6 @@ def iter_merge_sort(input_list: list) -> list:
         p *= 2
 
     return input_list
-
 
 if __name__ == "__main__":
     user_input = input("Enter numbers separated by a comma:\n").strip()
