@@ -59,7 +59,6 @@ def generate_parentheses_iterative(length: int) -> list[str]:
 
     return result
 
-
 if __name__ == "__main__":
     import doctest
 
