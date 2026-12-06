@@ -19,7 +19,6 @@
 import sys
 from random import randint
 
-
 class Node:
     """Binary Search Tree Node"""
 
@@ -33,7 +32,6 @@ class Node:
         'Node(key=1, freq=2)'
         """
         return f"Node(key={self.key}, freq={self.freq})"
-
 
 def print_binary_search_tree(root, key, i, j, parent, is_left):
     """
@@ -63,7 +61,6 @@ def print_binary_search_tree(root, key, i, j, parent, is_left):
 
     print_binary_search_tree(root, key, i, node - 1, key[node], True)
     print_binary_search_tree(root, key, node + 1, j, key[node], False)
-
 
 def find_optimal_binary_search_tree(nodes):
     """
@@ -133,12 +130,10 @@ def find_optimal_binary_search_tree(nodes):
     print(f"\nThe cost of optimal BST for given tree nodes is {dp[0][n - 1]}.")
     print_binary_search_tree(root, keys, 0, n - 1, -1, False)
 
-
 def main():
     # A sample binary search tree
     nodes = [Node(i, randint(1, 50)) for i in range(10, 0, -1)]
     find_optimal_binary_search_tree(nodes)
-
 
 if __name__ == "__main__":
     main()
