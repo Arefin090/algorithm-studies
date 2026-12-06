@@ -14,6 +14,8 @@
 
 ## Personal Notes
 
+- Edge case: empty input handling
+
 - Real-world application in search engines
 
 - Implementation variant in different languages
