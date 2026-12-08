@@ -7,10 +7,8 @@ https://en.wikipedia.org/wiki/Introsort
 import math
 from typing import Any, Protocol
 
-
 class Comparable(Protocol):
     def __lt__(self, other: Any, /) -> bool: ...
-
 
 def insertion_sort[T: Comparable](
     array: list[T], start: int = 0, end: int = 0
@@ -42,7 +40,6 @@ def insertion_sort[T: Comparable](
         array[temp_index] = temp_index_value
     return array
 
-
 def heapify[T: Comparable](
     array: list[T], index: int, heap_size: int, start: int = 0
 ) -> None:  # Max Heap
@@ -69,7 +66,6 @@ def heapify[T: Comparable](
             array[start + index],
         )
         heapify(array, largest, heap_size, start)
-
 
 def heap_sort[T: Comparable](
     array: list[T], start: int = 0, end: int | None = None
@@ -100,7 +96,6 @@ def heap_sort[T: Comparable](
 
     return array
 
-
 def median_of_3[T: Comparable](
     array: list[T], first_index: int, middle_index: int, last_index: int
 ) -> T:
@@ -125,7 +120,6 @@ def median_of_3[T: Comparable](
         return array[middle_index]
     else:
         return array[last_index]
-
 
 def partition[T: Comparable](array: list[T], low: int, high: int, pivot: T) -> int:
     """
@@ -154,7 +148,6 @@ def partition[T: Comparable](array: list[T], low: int, high: int, pivot: T) -> i
             return i
         array[i], array[j] = array[j], array[i]
         i += 1
-
 
 def sort[T: Comparable](array: list[T]) -> list[T]:
     """
@@ -187,7 +180,6 @@ def sort[T: Comparable](array: list[T]) -> list[T]:
     max_depth = 2 * math.ceil(math.log2(len(array)))
     size_threshold = 16
     return intro_sort(array, 0, len(array), size_threshold, max_depth)
-
 
 def intro_sort[T: Comparable](
     array: list[T], start: int, end: int, size_threshold: int, max_depth: int
@@ -227,7 +219,6 @@ def intro_sort[T: Comparable](
         intro_sort(array, p, end, size_threshold, max_depth)
         end = p
     return insertion_sort(array, start, end)
-
 
 if __name__ == "__main__":
     import doctest
