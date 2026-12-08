@@ -5,7 +5,6 @@ Worst Case Scenario : O(n^2) because native Python functions:min, max and remove
 already O(n)
 """
 
-
 def merge_sort(collection: list) -> list:
     """Pure implementation of the fastest merge sort algorithm in Python
 
@@ -32,7 +31,6 @@ def merge_sort(collection: list) -> list:
         collection.remove(max_one)
     end.reverse()
     return start + collection + end
-
 
 if __name__ == "__main__":
     user_input = input("Enter numbers separated by a comma:\n").strip()
