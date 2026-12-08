@@ -1,6 +1,5 @@
 # https://www.geeksforgeeks.org/solve-crossword-puzzle/
 
-
 def is_valid(
     puzzle: list[list[str]], word: str, row: int, col: int, vertical: bool
 ) -> bool:
@@ -31,7 +30,6 @@ def is_valid(
             return False
     return True
 
-
 def place_word(
     puzzle: list[list[str]], word: str, row: int, col: int, vertical: bool
 ) -> None:
@@ -49,7 +47,6 @@ def place_word(
             puzzle[row + i][col] = ch
         else:
             puzzle[row][col + i] = ch
-
 
 def remove_word(
     puzzle: list[list[str]],
@@ -75,7 +72,6 @@ def remove_word(
         r, c = (row + i, col) if vertical else (row, col + i)
         if snapshot[r][c] == "":
             puzzle[r][c] = ""
-
 
 def solve_crossword(puzzle: list[list[str]], words: list[str]) -> bool:
     """
@@ -109,7 +105,6 @@ def solve_crossword(puzzle: list[list[str]], words: list[str]) -> bool:
                     remove_word(puzzle, word, row, col, vertical, snapshot)
 
     return False
-
 
 if __name__ == "__main__":
     PUZZLE = [[""] * 3 for _ in range(3)]
