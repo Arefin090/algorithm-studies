@@ -12,7 +12,6 @@ index position cannot both be used.
 Reference: https://en.wikipedia.org/wiki/Longest_common_subsequence_problem
 """
 
-
 def longest_repeating_subsequence(string: str) -> int:
     """
     Find the length of the longest repeating subsequence in the given string.
@@ -80,7 +79,6 @@ def longest_repeating_subsequence(string: str) -> int:
                 dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])
 
     return dp[n][n]
-
 
 if __name__ == "__main__":
     import doctest
