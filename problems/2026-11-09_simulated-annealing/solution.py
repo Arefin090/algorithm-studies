@@ -5,7 +5,6 @@ from typing import Any
 
 from .hill_climbing import SearchProblem
 
-
 def simulated_annealing(
     search_prob,
     find_max: bool = True,
@@ -92,7 +91,6 @@ def simulated_annealing(
         plt.ylabel("Function values")
         plt.show()
     return best_state
-
 
 if __name__ == "__main__":
 
