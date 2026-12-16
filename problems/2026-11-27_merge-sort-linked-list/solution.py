@@ -1,7 +1,6 @@
 from collections.abc import Iterable
 from dataclasses import dataclass
 
-
 @dataclass(order=True)
 class Node:
     """
@@ -14,7 +13,6 @@ class Node:
 
     data: int
     next: Node | None = None
-
 
 def iter_linked_list(head: Node | None) -> Iterable[Node]:
     """
@@ -37,7 +35,6 @@ def iter_linked_list(head: Node | None) -> Iterable[Node]:
     while current:
         yield current.data
         current = current.next
-
 
 def get_middle(head: Node | None) -> Node | None:
     """
@@ -72,7 +69,6 @@ def get_middle(head: Node | None) -> Node | None:
         fast = fast.next.next
 
     return slow
-
 
 def merge(left: Node | None, right: Node | None) -> Node | None:
     """
@@ -112,7 +108,6 @@ def merge(left: Node | None, right: Node | None) -> Node | None:
         result.next = merge(left, right.next)
 
     return result
-
 
 def merge_sort_linked_list(head: Node | None) -> Node | None:
     """
@@ -154,7 +149,6 @@ def merge_sort_linked_list(head: Node | None) -> Node | None:
 
     # Merge sorted halves
     return merge(left, right)
-
 
 if __name__ == "__main__":
     import doctest
