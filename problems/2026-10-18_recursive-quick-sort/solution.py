@@ -10,11 +10,9 @@ For manual testing run:
 
 from typing import Any, Protocol
 
-
 class Comparable(Protocol):
     def __ge__(self, other: Any, /) -> bool: ...
     def __le__(self, other: Any, /) -> bool: ...
-
 
 def quick_sort[T: Comparable](data: list[T]) -> list[T]:
     """Sort a list of mutually comparable items with recursive quick sort.
@@ -55,7 +53,6 @@ def quick_sort[T: Comparable](data: list[T]) -> list[T]:
         data[0],
         *quick_sort([item for item in data[1:] if item > data[0]]),
     ]
-
 
 if __name__ == "__main__":
     import doctest
