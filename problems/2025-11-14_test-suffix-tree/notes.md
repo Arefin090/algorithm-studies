@@ -16,6 +16,8 @@
 
 - Optimization: early termination condition
 
+- Optimization: early termination condition
+
 - Comparison with similar algorithms
 
 - Implementation variant in different languages
