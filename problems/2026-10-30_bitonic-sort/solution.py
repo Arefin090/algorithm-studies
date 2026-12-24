@@ -8,10 +8,8 @@ from __future__ import annotations
 
 from typing import Protocol
 
-
 class Comparable(Protocol):
     def __lt__(self, other: object, /) -> bool: ...
-
 
 def comp_and_swap[T: Comparable](
     array: list[T], index1: int, index2: int, direction: int
@@ -45,7 +43,6 @@ def comp_and_swap[T: Comparable](
     ):
         array[index1], array[index2] = array[index2], array[index1]
 
-
 def bitonic_merge[T: Comparable](
     array: list[T], low: int, length: int, direction: int
 ) -> None:
@@ -70,7 +67,6 @@ def bitonic_merge[T: Comparable](
             comp_and_swap(array, i, i + middle, direction)
         bitonic_merge(array, low, middle, direction)
         bitonic_merge(array, low + middle, middle, direction)
-
 
 def bitonic_sort[T: Comparable](
     array: list[T], low: int, length: int, direction: int
@@ -110,7 +106,6 @@ def bitonic_sort[T: Comparable](
         bitonic_sort(array, low, middle, 1)
         bitonic_sort(array, low + middle, middle, 0)
         bitonic_merge(array, low, length, direction)
-
 
 if __name__ == "__main__":
     user_input = input("Enter numbers separated by a comma:\n").strip()
