@@ -1,6 +1,5 @@
 import math
 
-
 class Graph:
     def __init__(self, n=0):  # a graph with Node 0,1,...,N-1
         self.n = n
@@ -56,7 +55,6 @@ class Graph:
         inf
         """
         return self.dp[u][v]
-
 
 if __name__ == "__main__":
     import doctest
